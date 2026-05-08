@@ -1,0 +1,12 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "regions": ["sin1"],
+  "functions": {
+    "app/api/ccgd/generate/route.ts": { "maxDuration": 60 },
+    "app/api/script/generate/route.ts": { "maxDuration": 30 },
+    "app/api/script/storyboard/route.ts": { "maxDuration": 30 },
+    "app/api/ccgd/revise/route.ts": { "maxDuration": 60 }
+  }
+}
